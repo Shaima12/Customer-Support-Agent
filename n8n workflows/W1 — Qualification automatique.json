@@ -136,7 +136,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://copilot.app.n8n.cloud/webhook/assisted-response",
+        "url": "https://copilot-copilot.app.n8n.cloud/webhook/assisted-response",
         "sendBody": true,
         "specifyBody": "json",
         "jsonBody": "={\n  \"conversation_id\": \"{{ $('Webhook').first().json.body.conversation_id }}\",\n  \"message_id\": \"{{ $('Webhook').first().json.body.message_id }}\",\n  \"customer_id\": \"{{ $('Webhook').first().json.body.customer_id }}\",\n  \"content\": {{ JSON.stringify($('Webhook').first().json.body.content) }}\n}",

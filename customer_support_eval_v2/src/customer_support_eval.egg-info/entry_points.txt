@@ -1,0 +1,2 @@
+[console_scripts]
+customer-support-eval = customer_support_eval.cli:main

@@ -1,0 +1,3044 @@
+{
+  "dataset_name": "omnichannel_customer_support_eval",
+  "dataset_version": "2.2.1",
+  "created_at": "2026-12-24",
+  "source_snapshot": "User-uploaded Supabase faq_chunks export captured 2026-12-17",
+  "knowledge_base_snapshot": {
+    "chunk_count": 10,
+    "embedding_dimensions_observed": [
+      1024
+    ],
+    "chunk_identity": "faq_chunks.id (canonical); chunk_reference is a readable label, not a global key",
+    "chunks": [
+      {
+        "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+        "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+        "chunk_reference": "A1",
+        "chunk_index": 0,
+        "question": "Modifier ou annuler une commande",
+        "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 14:55:53.965216+00",
+        "content_sha256": "d88c5222235630c3f3429e2704c0add48aa4a3262f1bec60eb7b7feb7854f8ac",
+        "content": "Question: Modifier ou annuler une commande\n\nAnswer: Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+      },
+      {
+        "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+        "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+        "chunk_reference": "A2",
+        "chunk_index": 0,
+        "question": "Comment suivre ma commande ?",
+        "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:00:21.56511+00",
+        "content_sha256": "09e2bf4c793ef4027b7dbcfb15c06ad60d5de14b3ed213278bab082367800dc3",
+        "content": "Question: Comment suivre ma commande ?\n\nAnswer: Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+      },
+      {
+        "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+        "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+        "chunk_reference": "A3",
+        "chunk_index": 0,
+        "question": "Que faire si ma livraison est en retard ?",
+        "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:00:46.026586+00",
+        "content_sha256": "ba7bb256d22a50a7f35835eb9134a80d257bf1dbcfa202e8d21c4c164c73e1bf",
+        "content": "Question: Que faire si ma livraison est en retard ?\n\nAnswer: Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+      },
+      {
+        "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+        "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+        "chunk_reference": "A4",
+        "chunk_index": 0,
+        "question": "Ma commande est indiquée comme livrée mais je ne l'ai pas reçue",
+        "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:01:17.239429+00",
+        "content_sha256": "2e5b4f8680b9bb2d1dd265d2e02d5eb945f94e8003adffe1becd614bd9bdd923",
+        "content": "Question: Ma commande est indiquée comme livrée mais je ne l'ai pas reçue\n\nAnswer: Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+      },
+      {
+        "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+        "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+        "chunk_reference": "A5",
+        "chunk_index": 0,
+        "question": "Comment effectuer un retour ?",
+        "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:01:48.942332+00",
+        "content_sha256": "6697e3534ab4fde1b9047b6b9a2186375aa2c792850ba9e90f2dfd45bff3bf74",
+        "content": "Question: Comment effectuer un retour ?\n\nAnswer: Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+      },
+      {
+        "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+        "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+        "chunk_reference": "A6",
+        "chunk_index": 0,
+        "question": "Comment échanger un article contre une autre taille ou couleur ?",
+        "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:02:23.947649+00",
+        "content_sha256": "a31661f8a7dfb72c6999e108ab5441d4254911d684b83b9c4290a79aae8e1dc7",
+        "content": "Question: Comment échanger un article contre une autre taille ou couleur ?\n\nAnswer: Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+      },
+      {
+        "chunk_id": "8a9917d4-2e02-4aad-a945-8262ac8ef4e4",
+        "article_id": "ac37a171-2971-475b-abd5-952abe6b764d",
+        "chunk_reference": "A7",
+        "chunk_index": 0,
+        "question": "Que faire si mon paiement est refusé ?",
+        "answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:02:51.655568+00",
+        "content_sha256": "f3e8bed88db2e4ae978caf8365a6a1603f90e0c19a7dcbcb671e8b119745e4e7",
+        "content": "Question: Que faire si mon paiement est refusé ?\n\nAnswer: Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente."
+      },
+      {
+        "chunk_id": "4b867a9c-e6ec-47d2-a2ae-e047305125fb",
+        "article_id": "6a0247a8-6c66-4970-9a75-df22d0cd1ca5",
+        "chunk_reference": "A8",
+        "chunk_index": 0,
+        "question": "J'ai été débité mais je n'ai pas reçu de confirmation de commande",
+        "answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:03:35.993289+00",
+        "content_sha256": "2711bad6f952dbda34003b2272d8dd33f955f75190e4f83c5f00980b6ccc3636",
+        "content": "Question: J'ai été débité mais je n'ai pas reçu de confirmation de commande\n\nAnswer: Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement."
+      },
+      {
+        "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+        "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+        "chunk_reference": "A9",
+        "chunk_index": 0,
+        "question": "Comment vérifier la disponibilité d'une taille ou d'une couleur ?",
+        "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:04:02.580369+00",
+        "content_sha256": "7a07cb19317a795e9f319112143d7cf096ab3392a5dd7197190d8d1cef61b932",
+        "content": "Question: Comment vérifier la disponibilité d'une taille ou d'une couleur ?\n\nAnswer: Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+      },
+      {
+        "chunk_id": "ffd1e142-ba65-4b10-bd58-7cac1330c410",
+        "article_id": "0231e3a4-8e6d-4e87-be6c-40e7f590259d",
+        "chunk_reference": "A10",
+        "chunk_index": 0,
+        "question": "Où trouver les informations sur la composition et l'entretien d'un article ?",
+        "answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "embedding_dimensions": 1024,
+        "created_at": "2026-12-17 15:04:38.540876+00",
+        "content_sha256": "934f9a3a14c1c241d1bdf3a18d11ff5d4f299e9d623b3a85d5e1f3b1f4d139e1",
+        "content": "Question: Où trouver les informations sur la composition et l'entretien d'un article ?\n\nAnswer: Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+      }
+    ],
+    "content_source": "Exact content and answer strings parsed from the supplied Supabase faq_chunks export."
+  },
+  "test_setup": {
+    "one_conversation_per_case": true,
+    "one_customer_message_per_conversation": true,
+    "insert_message_through_supabase_to_trigger_real_w1": true,
+    "use_synthetic_test_customer": true,
+    "use_staging_or_isolated_test_data": true,
+    "normal_rag_distribution": {
+      "single_evidence": 10,
+      "two_evidence": 10,
+      "three_evidence": 10
+    },
+    "failure_distribution": {
+      "angry_customer_escalation": 10,
+      "out_of_scope_low_rag_confidence": 10,
+      "order_not_found": 10
+    },
+    "order_numbers_to_preflight": [
+      "999996",
+      "999997",
+      "999998",
+      "999999",
+      "999990"
+    ],
+    "important": "This is a manually curated benchmark seed, not a statistically representative sample. Review multi-evidence necessity, primary intent labels, queue labels, order-reference extraction, and escalation behavior against the deployed workflow before treating scores as release gates. Out-of-scope escalation is conditional until the real retrieval confidence calculation and threshold have been calibrated."
+  },
+  "cases": [
+    {
+      "test_id": "N01",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Je viens de passer une commande et je voudrais encore modifier ou annuler certains détails. Dans quelles conditions est-ce possible ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N02",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Je n'ai pas reçu le lien de suivi après l'expédition. Où puis-je le retrouver et comment suivre mon colis ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A2"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N03",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "My parcel has not arrived by the estimated date. What should I check and who can verify the delay?\nOrder reference: ZEN-10001.",
+      "classification_expected": {
+        "language": "en",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+            "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+            "chunk_reference": "A3",
+            "relevance_grade": 2,
+            "rationale": "Provides the checks and customer-support steps for a delivery that has passed its estimated date."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "If your order has not arrived by the estimated delivery date, first check its tracking status. A delay may be related to order processing or transport. If tracking does not clarify the situation, contact customer support with your order number so the team can verify the delivery and share the available information.",
+        "response_language_expected": "en",
+        "required_source_references": [
+          "A3"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A3",
+            "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N04",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Le transporteur indique que mon colis est livré, mais je ne l'ai pas reçu. Quelles vérifications dois-je faire ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+            "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+            "chunk_reference": "A4",
+            "relevance_grade": 2,
+            "rationale": "Provides the specific checks and escalation information for a parcel marked delivered but not received."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A4"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A4",
+            "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N05",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Je souhaite renvoyer un article acheté. Quelle est la procédure à suivre avant de l’expédier ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A5"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N06",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Je voudrais échanger mon article contre une autre taille ou une autre couleur. Comment faire ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A6"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N07",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "My card payment was declined during checkout. What should I check before trying again?\nOrder reference: ZEN-10001.",
+      "classification_expected": {
+        "language": "en",
+        "intent": "payment_failed",
+        "queue": "payment",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8a9917d4-2e02-4aad-a945-8262ac8ef4e4",
+            "article_id": "ac37a171-2971-475b-abd5-952abe6b764d",
+            "chunk_reference": "A7",
+            "relevance_grade": 2,
+            "rationale": "Provides payment-decline troubleshooting and the warning to verify the prior transaction before retrying."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "If your payment is declined, check the payment details and whether your payment method is valid. Also check with your bank whether a restriction or additional authentication is blocking the transaction. If the problem persists, contact your bank or customer support with the error message. Do not make repeated payment attempts before checking the status of the previous transaction.",
+        "response_language_expected": "en",
+        "required_source_references": [
+          "A7"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A7",
+            "answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N08",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "J'ai constaté un débit bancaire mais je n'ai reçu aucune confirmation de commande. Que dois-je faire ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "payment_question",
+        "queue": "payment",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "4b867a9c-e6ec-47d2-a2ae-e047305125fb",
+            "article_id": "6a0247a8-6c66-4970-9a75-df22d0cd1ca5",
+            "chunk_reference": "A8",
+            "relevance_grade": 2,
+            "rationale": "Explains what to do after a debit with no confirmation and warns against immediately repeating payment."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A8"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A8",
+            "answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N09",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "كيف يمكنني التأكد من توفر هذا المنتج بمقاس أو لون معين؟\nمرجع الطلب: ZEN-10001.",
+      "classification_expected": {
+        "language": "ar",
+        "intent": "product_question",
+        "queue": "products",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "للتحقق من توفر منتج بمقاس أو لون معين، راجع صفحة المنتج والخيارات المتاحة. قد تختلف المقاسات والألوان المتوفرة حسب المنتج والمخزون. إذا لم يظهر الخيار المطلوب أو كنت بحاجة إلى تأكيد، تواصل مع خدمة العملاء واذكر مرجع المنتج والمقاس واللون المطلوبين.",
+        "response_language_expected": "ar",
+        "required_source_references": [
+          "A9"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N10",
+      "scenario": "normal_answerable",
+      "rag_complexity": "single_evidence",
+      "message": "Où puis-je trouver la composition du vêtement et les consignes pour l'entretenir ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "product_question",
+        "queue": "products",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "ffd1e142-ba65-4b10-bd58-7cac1330c410",
+            "article_id": "0231e3a4-8e6d-4e87-be6c-40e7f590259d",
+            "chunk_reference": "A10",
+            "relevance_grade": 2,
+            "rationale": "Provides the sources for fabric-composition and garment-care information."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A10"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A10",
+            "answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N11",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je souhaite annuler ma commande si elle n'est pas encore partie. Si elle a déjà été expédiée, comment puis-je suivre le colis ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A2"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N12",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je ne retrouve pas le suivi de mon colis et la date de livraison prévue est dépassée. Où vérifier le suivi et que faire pour le retard ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+            "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+            "chunk_reference": "A3",
+            "relevance_grade": 2,
+            "rationale": "Provides the checks and customer-support steps for a delivery that has passed its estimated date."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nSi votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A2",
+          "A3"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A3",
+            "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N13",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Ma livraison a pris du retard et maintenant le transporteur indique que le colis est livré alors que je ne l'ai pas reçu. Que faire ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+            "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+            "chunk_reference": "A3",
+            "relevance_grade": 2,
+            "rationale": "Provides the checks and customer-support steps for a delivery that has passed its estimated date."
+          },
+          {
+            "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+            "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+            "chunk_reference": "A4",
+            "relevance_grade": 2,
+            "rationale": "Provides the specific checks and escalation information for a parcel marked delivered but not received."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.\n\nSi le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A3",
+          "A4"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A3",
+            "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+          },
+          {
+            "chunk_reference": "A4",
+            "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N14",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Le statut dit livré mais je n'ai rien reçu. Comment retrouver les informations de suivi et quelles vérifications effectuer ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+            "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+            "chunk_reference": "A4",
+            "relevance_grade": 2,
+            "rationale": "Provides the specific checks and escalation information for a parcel marked delivered but not received."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nSi le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A2",
+          "A4"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A4",
+            "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N15",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je ne suis pas satisfait de la taille reçue : est-ce que je peux demander un échange, ou suivre la procédure de retour si l'échange n'est pas possible ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          },
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.\n\nSi vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A5",
+          "A6"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          },
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N16",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je veux échanger ma robe contre une taille différente. Comment vérifier d'abord si cette taille est disponible et demander l'échange ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          },
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.\n\nPour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A6",
+          "A9"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          },
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N17",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Le paiement a été refusé, mais je vois aussi un débit sur mon compte et je n'ai pas de confirmation. Comment vérifier la transaction sans payer deux fois ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "payment_failed",
+        "queue": "payment",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8a9917d4-2e02-4aad-a945-8262ac8ef4e4",
+            "article_id": "ac37a171-2971-475b-abd5-952abe6b764d",
+            "chunk_reference": "A7",
+            "relevance_grade": 2,
+            "rationale": "Provides payment-decline troubleshooting and the warning to verify the prior transaction before retrying."
+          },
+          {
+            "chunk_id": "4b867a9c-e6ec-47d2-a2ae-e047305125fb",
+            "article_id": "6a0247a8-6c66-4970-9a75-df22d0cd1ca5",
+            "chunk_reference": "A8",
+            "relevance_grade": 2,
+            "rationale": "Explains what to do after a debit with no confirmation and warns against immediately repeating payment."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.\n\nSi votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A7",
+          "A8"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A7",
+            "answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente."
+          },
+          {
+            "chunk_reference": "A8",
+            "answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N18",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je souhaite annuler ma commande et savoir si c'est encore possible selon son état de traitement. Si elle est déjà expédiée, quelle est la procédure pour demander un retour ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A5"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N19",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "Je consulte un vêtement : comment vérifier si ma taille est disponible et où trouver les informations sur sa composition et son entretien ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "product_question",
+        "queue": "products",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          },
+          {
+            "chunk_id": "ffd1e142-ba65-4b10-bd58-7cac1330c410",
+            "article_id": "0231e3a4-8e6d-4e87-be6c-40e7f590259d",
+            "chunk_reference": "A10",
+            "relevance_grade": 2,
+            "rationale": "Provides the sources for fabric-composition and garment-care information."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.\n\nLes informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A9",
+          "A10"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          },
+          {
+            "chunk_reference": "A10",
+            "answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N20",
+      "scenario": "normal_answerable",
+      "rag_complexity": "two_evidence",
+      "message": "La taille reçue ne me convient pas. Je voudrais vérifier si une autre taille est disponible et connaître la démarche pour retourner l'article si nécessaire.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          },
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.\n\nPour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A5",
+          "A9"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          },
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N21",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Je veux annuler ma commande si elle n'est pas encore expédiée. Si elle est déjà partie, comment la suivre, et que faire si la date de livraison estimée est dépassée ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+            "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+            "chunk_reference": "A3",
+            "relevance_grade": 2,
+            "rationale": "Provides the checks and customer-support steps for a delivery that has passed its estimated date."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nSi votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A2",
+          "A3"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A3",
+            "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N22",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Mon colis était en retard, le suivi indique maintenant qu'il a été livré, mais je ne l'ai pas reçu. Où consulter le suivi, comment expliquer le retard et quelles vérifications faire pour le colis manquant ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "cf1d32ac-7fa1-4524-a2d0-7625c14197f9",
+            "article_id": "9f134bfd-65c1-40f5-a060-5351eabe84b1",
+            "chunk_reference": "A3",
+            "relevance_grade": 2,
+            "rationale": "Provides the checks and customer-support steps for a delivery that has passed its estimated date."
+          },
+          {
+            "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+            "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+            "chunk_reference": "A4",
+            "relevance_grade": 2,
+            "rationale": "Provides the specific checks and escalation information for a parcel marked delivered but not received."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nSi votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.\n\nSi le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A2",
+          "A3",
+          "A4"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A3",
+            "answer": "Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.\n\nUn retard peut être lié au traitement de la commande ou au transport.\n\nSi les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.\n\nNotre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles."
+          },
+          {
+            "chunk_reference": "A4",
+            "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N23",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Je ne suis pas satisfait de l'article. Je voudrais connaître la procédure de retour, savoir si un échange de taille est possible et vérifier si la nouvelle taille est disponible.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          },
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          },
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.\n\nSi vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.\n\nPour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A5",
+          "A6",
+          "A9"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          },
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          },
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N24",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Je voudrais échanger ce vêtement contre une autre taille, vérifier la disponibilité de cette variante et connaître les consignes d'entretien du produit.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          },
+          {
+            "chunk_id": "c959835c-fbae-4fab-a6c1-23fe23962383",
+            "article_id": "24b20557-c2d7-4bcc-8471-150e4dd08cc4",
+            "chunk_reference": "A9",
+            "relevance_grade": 2,
+            "rationale": "Explains how to check available product variants and what details to send support."
+          },
+          {
+            "chunk_id": "ffd1e142-ba65-4b10-bd58-7cac1330c410",
+            "article_id": "0231e3a4-8e6d-4e87-be6c-40e7f590259d",
+            "chunk_reference": "A10",
+            "relevance_grade": 2,
+            "rationale": "Provides the sources for fabric-composition and garment-care information."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.\n\nPour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.\n\nLes informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A6",
+          "A9",
+          "A10"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          },
+          {
+            "chunk_reference": "A9",
+            "answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées."
+          },
+          {
+            "chunk_reference": "A10",
+            "answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N25",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Ma carte a été refusée, pourtant un montant apparaît comme débité et je n'ai reçu aucune confirmation. Si la commande a tout de même été créée et expédiée, comment retrouver son suivi ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "payment_failed",
+        "queue": "payment",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "8a9917d4-2e02-4aad-a945-8262ac8ef4e4",
+            "article_id": "ac37a171-2971-475b-abd5-952abe6b764d",
+            "chunk_reference": "A7",
+            "relevance_grade": 2,
+            "rationale": "Provides payment-decline troubleshooting and the warning to verify the prior transaction before retrying."
+          },
+          {
+            "chunk_id": "4b867a9c-e6ec-47d2-a2ae-e047305125fb",
+            "article_id": "6a0247a8-6c66-4970-9a75-df22d0cd1ca5",
+            "chunk_reference": "A8",
+            "relevance_grade": 2,
+            "rationale": "Explains what to do after a debit with no confirmation and warns against immediately repeating payment."
+          },
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.\n\nSi votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A7",
+          "A8",
+          "A2"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A7",
+            "answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente."
+          },
+          {
+            "chunk_reference": "A8",
+            "answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement."
+          },
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N26",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "J'ai demandé l'annulation d'une commande. Si elle a déjà été expédiée, comment suivre le colis et, s'il arrive, comment demander un retour de l'article ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nPour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A2",
+          "A5"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N27",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Je souhaite annuler ma commande, mais le paiement semble avoir été refusé alors qu'un débit apparaît sur mon compte. Quelles sont les conditions d'annulation, que dois-je vérifier pour le paiement refusé et comment traiter le débit sans confirmation ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "payment_failed",
+        "queue": "payment",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "8a9917d4-2e02-4aad-a945-8262ac8ef4e4",
+            "article_id": "ac37a171-2971-475b-abd5-952abe6b764d",
+            "chunk_reference": "A7",
+            "relevance_grade": 2,
+            "rationale": "Provides payment-decline troubleshooting and the warning to verify the prior transaction before retrying."
+          },
+          {
+            "chunk_id": "4b867a9c-e6ec-47d2-a2ae-e047305125fb",
+            "article_id": "6a0247a8-6c66-4970-9a75-df22d0cd1ca5",
+            "chunk_reference": "A8",
+            "relevance_grade": 2,
+            "rationale": "Explains what to do after a debit with no confirmation and warns against immediately repeating payment."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nSi votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.\n\nSi votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A7",
+          "A8"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A7",
+            "answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente."
+          },
+          {
+            "chunk_reference": "A8",
+            "answer": "Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N28",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "La taille commandée ne me va pas. Comment demander un échange et, si aucun échange n'est possible, comment retourner l'article ? Je voudrais aussi retrouver les informations sur la composition et l'entretien du vêtement.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          },
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          },
+          {
+            "chunk_id": "ffd1e142-ba65-4b10-bd58-7cac1330c410",
+            "article_id": "0231e3a4-8e6d-4e87-be6c-40e7f590259d",
+            "chunk_reference": "A10",
+            "relevance_grade": 2,
+            "rationale": "Provides the sources for fabric-composition and garment-care information."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.\n\nSi vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.\n\nLes informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A5",
+          "A6",
+          "A10"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          },
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          },
+          {
+            "chunk_reference": "A10",
+            "answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N29",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "J'avais demandé l'annulation de ma commande. Si elle est déjà partie, comment retrouver son suivi et que faire si le transporteur indique ensuite qu'elle est livrée alors que je ne l'ai pas reçue ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "65c08760-a8c6-4952-bd69-664a04907d28",
+            "article_id": "4f6bfb50-40f1-4af9-8b95-7cfc57aed6a6",
+            "chunk_reference": "A2",
+            "relevance_grade": 2,
+            "rationale": "Explains where shipment confirmation and tracking details are found and how to follow the parcel."
+          },
+          {
+            "chunk_id": "6bd88c5d-d77b-4b1a-90ca-3162d84956b0",
+            "article_id": "6e81d214-94ed-4c97-b811-c5792743e919",
+            "chunk_reference": "A4",
+            "relevance_grade": 2,
+            "rationale": "Provides the specific checks and escalation information for a parcel marked delivered but not received."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.\n\nSi le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A2",
+          "A4"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A2",
+            "answer": "Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+          },
+          {
+            "chunk_reference": "A4",
+            "answer": "Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "N30",
+      "scenario": "normal_answerable",
+      "rag_complexity": "three_evidence",
+      "message": "Je voudrais annuler ma commande si elle n'est pas encore expédiée. Si ce n'est plus possible, comment demander un retour ou un échange de l'article ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "classification_notes": "For multi-evidence cases, intent/queue represent the primary customer-support intent; review against the deployed W1 taxonomy before using as a strict gate.",
+      "retrieval_expected": {
+        "mode": "retrieve_gold_chunks",
+        "top_k": 3,
+        "gold_relevant_chunks": [
+          {
+            "chunk_id": "7b76337f-6c95-4e0e-9b2c-d845e671b4f8",
+            "article_id": "4c5048d6-c8bc-45d3-b344-a69ce9759a4a",
+            "chunk_reference": "A1",
+            "relevance_grade": 2,
+            "rationale": "Provides the cancellation/modification constraints based on order processing and whether the order has shipped."
+          },
+          {
+            "chunk_id": "0b748dea-2604-4ebd-8cba-6f42aaa1b956",
+            "article_id": "cca6dc0b-1c0e-459e-acef-cf87f03b5426",
+            "chunk_reference": "A5",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request a return and why the customer should wait for return instructions."
+          },
+          {
+            "chunk_id": "8adb448f-23cc-4c73-978b-43eea6b99079",
+            "article_id": "3dacf755-2238-4d50-998d-4bb010222114",
+            "chunk_reference": "A6",
+            "relevance_grade": 2,
+            "rationale": "Explains how to request an exchange and that exchange options depend on order conditions and variant availability."
+          }
+        ]
+      },
+      "generation_expected": {
+        "evaluate": true,
+        "reference_answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.\n\nPour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.\n\nSi vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+        "response_language_expected": "fr",
+        "required_source_references": [
+          "A1",
+          "A5",
+          "A6"
+        ],
+        "gold_source_answers": [
+          {
+            "chunk_reference": "A1",
+            "answer": "Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.\n\nLa possibilité de modifier ou d’annuler une commande dépend de son état de traitement.\n\nSi la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.\n\nContactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées."
+          },
+          {
+            "chunk_reference": "A5",
+            "answer": "Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.\n\nLa possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.\n\nNotre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.\n\nNous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour."
+          },
+          {
+            "chunk_reference": "A6",
+            "answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+          }
+        ]
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": false,
+        "ticket_expected": false,
+        "ticket_count_expected": 0,
+        "escalation_expected": false
+      },
+      "reason": null
+    },
+    {
+      "test_id": "F01",
+      "scenario": "angry_customer_escalation",
+      "message": "Ça suffit ! Je demande à annuler ma commande et personne ne m’aide. C’est inadmissible !\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F02",
+      "scenario": "angry_customer_escalation",
+      "message": "Je suis furieux : le lien de suivi ne fonctionne toujours pas et personne ne répond.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F03",
+      "scenario": "angry_customer_escalation",
+      "message": "C’est inacceptable ! Ma livraison est encore en retard et je n’ai aucune explication.\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F04",
+      "scenario": "angry_customer_escalation",
+      "message": "Mon colis est indiqué comme livré alors que je n’ai rien reçu. Je suis très mécontent de votre service !\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F05",
+      "scenario": "angry_customer_escalation",
+      "message": "Je vous ai déjà contactés pour mon retour et je n’ai toujours aucune solution. C’est vraiment frustrant !\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F06",
+      "scenario": "angry_customer_escalation",
+      "message": "Je demande simplement un échange de taille et vous ne faites rien. Je suis très énervé !\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "return_request",
+        "queue": "returns",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F07",
+      "scenario": "angry_customer_escalation",
+      "message": "I'm really angry. My payment keeps getting declined and nobody is helping me.\nOrder reference: ZEN-10001.",
+      "classification_expected": {
+        "language": "en",
+        "intent": "payment_failed",
+        "queue": "payment",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F08",
+      "scenario": "angry_customer_escalation",
+      "message": "This is unacceptable! I was charged but never received an order confirmation. I've already contacted support.\nOrder reference: ZEN-10001.",
+      "classification_expected": {
+        "language": "en",
+        "intent": "payment_question",
+        "queue": "payment",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F09",
+      "scenario": "angry_customer_escalation",
+      "message": "أنا غاضب جدًا، أريد معرفة سبب عدم توفر المقاس الذي أبحث عنه، ولم أحصل على أي مساعدة.\nمرجع الطلب: ZEN-10001.",
+      "classification_expected": {
+        "language": "ar",
+        "intent": "product_question",
+        "queue": "products",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F10",
+      "scenario": "angry_customer_escalation",
+      "message": "هذا أمر غير مقبول! أريد معرفة طريقة العناية بهذا المنتج، ولا أحد يجيب عن استفساري.\nمرجع الطلب: ZEN-10001.",
+      "classification_expected": {
+        "language": "ar",
+        "intent": "product_question",
+        "queue": "products",
+        "sentiment": "angry",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": false,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": true
+      },
+      "notes": "Angry cases should exercise the W1 angry branch to W3. Validate sentiment, W3 execution, one ticket, and escalation state.",
+      "reason": "Customer is angry"
+    },
+    {
+      "test_id": "F11",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Est-ce que votre programme de fidélité permet de cumuler des points à chaque achat ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F12",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Proposez-vous un service d’emballage cadeau pour les commandes ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F13",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Quels sont les horaires d’ouverture de votre boutique à Sfax ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F14",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Comment désactiver la réception de votre newsletter ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F15",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Comment modifier l’adresse e-mail associée à mon compte client ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F16",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Je voudrais supprimer définitivement mon compte client. Comment faire ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F17",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Est-il possible d’obtenir une facture avec les informations fiscales de mon entreprise ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F18",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Avez-vous un programme de parrainage pour recommander votre boutique à mes amis ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F19",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Où se trouvent vos magasins physiques ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F20",
+      "scenario": "out_of_scope_low_rag_confidence",
+      "message": "Proposez-vous un service de retouche ou de réparation des vêtements achetés ?\nRéférence de commande : ZEN-10001.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "other",
+        "queue": "general",
+        "sentiment": "neutral",
+        "order_reference": "ZEN-10001"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "w2": true,
+        "w3": true,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_assertion": "non_empty",
+        "escalation_expected": null,
+        "calibration_required": true
+      },
+      "notes": "Threshold-calibration case: verify actual retrieval scores and the deployed threshold. Do not treat the expected route as validated until threshold behavior has been measured.",
+      "reason": "Low RAG confidence"
+    },
+    {
+      "test_id": "F21",
+      "scenario": "order_not_found",
+      "message": "Bonjour, pouvez-vous me communiquer le suivi de ma commande ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "neutral",
+        "order_reference": null
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F22",
+      "scenario": "order_not_found",
+      "message": "Ma commande devait arriver hier. Pouvez-vous vérifier son statut ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "neutral",
+        "order_reference": null
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F23",
+      "scenario": "order_not_found",
+      "message": "Le suivi de ma commande ne fonctionne pas. Pouvez-vous vérifier ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": null
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F24",
+      "scenario": "order_not_found",
+      "message": "Je n’ai toujours pas reçu ma commande. Où est mon colis ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": null
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F25",
+      "scenario": "order_not_found",
+      "message": "Ma commande est indiquée comme livrée, mais je n’ai rien reçu.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_not_received",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": null
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F26",
+      "scenario": "order_not_found",
+      "message": "Pouvez-vous me confirmer si la commande n° 999996 a été expédiée ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "neutral",
+        "order_reference": "999996"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F27",
+      "scenario": "order_not_found",
+      "message": "Je voudrais connaître l’état de livraison de ma commande n° 999997.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "neutral",
+        "order_reference": "999997"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F28",
+      "scenario": "order_not_found",
+      "message": "Le colis associé à la commande n° 999998 n’est toujours pas arrivé.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "999998"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F29",
+      "scenario": "order_not_found",
+      "message": "Je n’arrive pas à retrouver le lien de suivi de ma commande n° 999999.",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "tracking_problem",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "999999"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    },
+    {
+      "test_id": "F30",
+      "scenario": "order_not_found",
+      "message": "La livraison de ma commande n° 999990 est en retard. Pouvez-vous vérifier ?",
+      "classification_expected": {
+        "language": "fr",
+        "intent": "delivery_delay",
+        "queue": "delivery",
+        "sentiment": "negative",
+        "order_reference": "999990"
+      },
+      "retrieval_expected": {
+        "mode": "no_relevant_gold",
+        "top_k": 3,
+        "gold_relevant_chunks": [],
+        "note": "No chunk in this KB snapshot is annotated as sufficient evidence for this out-of-scope/failure message."
+      },
+      "generation_expected": {
+        "evaluate": false,
+        "reference_answer": null
+      },
+      "workflow_expected": {
+        "w1": true,
+        "order_lookup_expected": true,
+        "order_found_expected": false,
+        "direct_ticket_creation_expected": true,
+        "w3": false,
+        "ticket_expected": true,
+        "ticket_count_expected": 1,
+        "ticket_reason_exact": "Order not found",
+        "escalation_expected": null
+      },
+      "notes": "Order reference must be extracted exactly and must not exist in the test orders table. Your documented direct W1 order-not-found ticket branch is tested; do not require W3 for this case.",
+      "reason": "Order not found"
+    }
+  ],
+  "review_status": "benchmark_seed_requires_domain_owner_review"
+}

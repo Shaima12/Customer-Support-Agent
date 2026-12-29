@@ -1,0 +1,421 @@
+﻿test_id,scenario,rag_complexity,message,expected_language,expected_intent,expected_queue,expected_sentiment,expected_order_reference,gold_chunk_ids,gold_chunk_references,gold_chunk_count,reference_answer,expected_chain,ticket_expected,escalation_expected,calibration_required
+N01,normal_answerable,single_evidence,Je viens de passer une commande et je voudrais encore modifier ou annuler certains détails. Dans quelles conditions est-ce possible ?,fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8,A1,1,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.",W1>W2,False,False,False
+N02,normal_answerable,single_evidence,Je n'ai pas reçu le lien de suivi après l'expédition. Où puis-je le retrouver et comment suivre mon colis ?,fr,tracking_problem,delivery,neutral,,65c08760-a8c6-4952-bd69-664a04907d28,A2,1,"Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",W1>W2,False,False,False
+N03,normal_answerable,single_evidence,My parcel has not arrived by the estimated date. What should I check and who can verify the delay?,en,delivery_delay,delivery,neutral,,cf1d32ac-7fa1-4524-a2d0-7625c14197f9,A3,1,"If your order has not arrived by the estimated delivery date, first check its tracking status. A delay may be related to order processing or transport. If tracking does not clarify the situation, contact customer support with your order number so the team can verify the delivery and share the available information.",W1>W2,False,False,False
+N04,normal_answerable,single_evidence,"Le transporteur indique que mon colis est livré, mais je ne l'ai pas reçu. Quelles vérifications dois-je faire ?",fr,delivery_not_received,delivery,neutral,,6bd88c5d-d77b-4b1a-90ca-3162d84956b0,A4,1,"Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.
+
+Vous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.
+
+Si vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",W1>W2,False,False,False
+N05,normal_answerable,single_evidence,Je souhaite renvoyer un article acheté. Quelle est la procédure à suivre avant de l’expédier ?,fr,return_request,returns,neutral,,0b748dea-2604-4ebd-8cba-6f42aaa1b956,A5,1,"Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",W1>W2,False,False,False
+N06,normal_answerable,single_evidence,Je voudrais échanger mon article contre une autre taille ou une autre couleur. Comment faire ?,fr,return_request,returns,neutral,,8adb448f-23cc-4c73-978b-43eea6b99079,A6,1,"Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",W1>W2,False,False,False
+N07,normal_answerable,single_evidence,My card payment was declined during checkout. What should I check before trying again?,en,payment_failed,payment,neutral,,8a9917d4-2e02-4aad-a945-8262ac8ef4e4,A7,1,"If your payment is declined, check the payment details and whether your payment method is valid. Also check with your bank whether a restriction or additional authentication is blocking the transaction. If the problem persists, contact your bank or customer support with the error message. Do not make repeated payment attempts before checking the status of the previous transaction.",W1>W2,False,False,False
+N08,normal_answerable,single_evidence,J'ai constaté un débit bancaire mais je n'ai reçu aucune confirmation de commande. Que dois-je faire ?,fr,payment_question,payment,neutral,,4b867a9c-e6ec-47d2-a2ae-e047305125fb,A8,1,"Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.
+
+Ne répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.
+
+Contactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.
+
+Notre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",W1>W2,False,False,False
+N09,normal_answerable,single_evidence,كيف يمكنني التأكد من توفر هذا المنتج بمقاس أو لون معين؟,ar,product_question,products,neutral,,c959835c-fbae-4fab-a6c1-23fe23962383,A9,1,للتحقق من توفر منتج بمقاس أو لون معين، راجع صفحة المنتج والخيارات المتاحة. قد تختلف المقاسات والألوان المتوفرة حسب المنتج والمخزون. إذا لم يظهر الخيار المطلوب أو كنت بحاجة إلى تأكيد، تواصل مع خدمة العملاء واذكر مرجع المنتج والمقاس واللون المطلوبين.,W1>W2,False,False,False
+N10,normal_answerable,single_evidence,Où puis-je trouver la composition du vêtement et les consignes pour l'entretenir ?,fr,product_question,products,neutral,,ffd1e142-ba65-4b10-bd58-7cac1330c410,A10,1,"Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.
+
+Les instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.
+
+Si vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",W1>W2,False,False,False
+N11,normal_answerable,two_evidence,"Je souhaite annuler ma commande si elle n'est pas encore partie. Si elle a déjà été expédiée, comment puis-je suivre le colis ?",fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;65c08760-a8c6-4952-bd69-664a04907d28,A1;A2,2,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",W1>W2,False,False,False
+N12,normal_answerable,two_evidence,Je ne retrouve pas le suivi de mon colis et la date de livraison prévue est dépassée. Où vérifier le suivi et que faire pour le retard ?,fr,delivery_delay,delivery,neutral,,65c08760-a8c6-4952-bd69-664a04907d28;cf1d32ac-7fa1-4524-a2d0-7625c14197f9,A2;A3,2,"Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.
+
+Un retard peut être lié au traitement de la commande ou au transport.
+
+Si les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.
+
+Notre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.",W1>W2,False,False,False
+N13,normal_answerable,two_evidence,Ma livraison a pris du retard et maintenant le transporteur indique que le colis est livré alors que je ne l'ai pas reçu. Que faire ?,fr,delivery_not_received,delivery,neutral,,cf1d32ac-7fa1-4524-a2d0-7625c14197f9;6bd88c5d-d77b-4b1a-90ca-3162d84956b0,A3;A4,2,"Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.
+
+Un retard peut être lié au traitement de la commande ou au transport.
+
+Si les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.
+
+Notre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.
+
+Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.
+
+Vous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.
+
+Si vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",W1>W2,False,False,False
+N14,normal_answerable,two_evidence,Le statut dit livré mais je n'ai rien reçu. Comment retrouver les informations de suivi et quelles vérifications effectuer ?,fr,delivery_not_received,delivery,neutral,,65c08760-a8c6-4952-bd69-664a04907d28;6bd88c5d-d77b-4b1a-90ca-3162d84956b0,A2;A4,2,"Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.
+
+Vous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.
+
+Si vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",W1>W2,False,False,False
+N15,normal_answerable,two_evidence,"Je ne suis pas satisfait de la taille reçue : est-ce que je peux demander un échange, ou suivre la procédure de retour si l'échange n'est pas possible ?",fr,return_request,returns,neutral,,0b748dea-2604-4ebd-8cba-6f42aaa1b956;8adb448f-23cc-4c73-978b-43eea6b99079,A5;A6,2,"Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.
+
+Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",W1>W2,False,False,False
+N16,normal_answerable,two_evidence,Je veux échanger ma robe contre une taille différente. Comment vérifier d'abord si cette taille est disponible et demander l'échange ?,fr,return_request,returns,neutral,,8adb448f-23cc-4c73-978b-43eea6b99079;c959835c-fbae-4fab-a6c1-23fe23962383,A6;A9,2,"Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.
+
+Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.
+
+Les tailles et couleurs disponibles peuvent varier selon le produit et les stocks.
+
+Si la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",W1>W2,False,False,False
+N17,normal_answerable,two_evidence,"Le paiement a été refusé, mais je vois aussi un débit sur mon compte et je n'ai pas de confirmation. Comment vérifier la transaction sans payer deux fois ?",fr,payment_failed,payment,neutral,,8a9917d4-2e02-4aad-a945-8262ac8ef4e4;4b867a9c-e6ec-47d2-a2ae-e047305125fb,A7;A8,2,"Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.
+
+Vérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.
+
+Si le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.
+
+Évitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.
+
+Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.
+
+Ne répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.
+
+Contactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.
+
+Notre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",W1>W2,False,False,False
+N18,normal_answerable,two_evidence,"Je souhaite annuler ma commande et savoir si c'est encore possible selon son état de traitement. Si elle est déjà expédiée, quelle est la procédure pour demander un retour ?",fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;0b748dea-2604-4ebd-8cba-6f42aaa1b956,A1;A5,2,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",W1>W2,False,False,False
+N19,normal_answerable,two_evidence,Je consulte un vêtement : comment vérifier si ma taille est disponible et où trouver les informations sur sa composition et son entretien ?,fr,product_question,products,neutral,,c959835c-fbae-4fab-a6c1-23fe23962383;ffd1e142-ba65-4b10-bd58-7cac1330c410,A9;A10,2,"Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.
+
+Les tailles et couleurs disponibles peuvent varier selon le produit et les stocks.
+
+Si la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.
+
+Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.
+
+Les instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.
+
+Si vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",W1>W2,False,False,False
+N20,normal_answerable,two_evidence,La taille reçue ne me convient pas. Je voudrais vérifier si une autre taille est disponible et connaître la démarche pour retourner l'article si nécessaire.,fr,return_request,returns,neutral,,0b748dea-2604-4ebd-8cba-6f42aaa1b956;c959835c-fbae-4fab-a6c1-23fe23962383,A5;A9,2,"Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.
+
+Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.
+
+Les tailles et couleurs disponibles peuvent varier selon le produit et les stocks.
+
+Si la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",W1>W2,False,False,False
+N21,normal_answerable,three_evidence,"Je veux annuler ma commande si elle n'est pas encore expédiée. Si elle est déjà partie, comment la suivre, et que faire si la date de livraison estimée est dépassée ?",fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;65c08760-a8c6-4952-bd69-664a04907d28;cf1d32ac-7fa1-4524-a2d0-7625c14197f9,A1;A2;A3,3,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.
+
+Un retard peut être lié au traitement de la commande ou au transport.
+
+Si les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.
+
+Notre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.",W1>W2,False,False,False
+N22,normal_answerable,three_evidence,"Mon colis était en retard, le suivi indique maintenant qu'il a été livré, mais je ne l'ai pas reçu. Où consulter le suivi, comment expliquer le retard et quelles vérifications faire pour le colis manquant ?",fr,delivery_not_received,delivery,neutral,,65c08760-a8c6-4952-bd69-664a04907d28;cf1d32ac-7fa1-4524-a2d0-7625c14197f9;6bd88c5d-d77b-4b1a-90ca-3162d84956b0,A2;A3;A4,3,"Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Si votre commande n’arrive pas à la date de livraison estimée, commencez par vérifier son état de suivi.
+
+Un retard peut être lié au traitement de la commande ou au transport.
+
+Si les informations de suivi ne permettent pas de comprendre la situation, contactez le service client en indiquant votre numéro de commande.
+
+Notre équipe pourra vérifier l’état de votre livraison et vous communiquer les informations disponibles.
+
+Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.
+
+Vous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.
+
+Si vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",W1>W2,False,False,False
+N23,normal_answerable,three_evidence,"Je ne suis pas satisfait de l'article. Je voudrais connaître la procédure de retour, savoir si un échange de taille est possible et vérifier si la nouvelle taille est disponible.",fr,return_request,returns,neutral,,0b748dea-2604-4ebd-8cba-6f42aaa1b956;8adb448f-23cc-4c73-978b-43eea6b99079;c959835c-fbae-4fab-a6c1-23fe23962383,A5;A6;A9,3,"Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.
+
+Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.
+
+Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.
+
+Les tailles et couleurs disponibles peuvent varier selon le produit et les stocks.
+
+Si la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",W1>W2,False,False,False
+N24,normal_answerable,three_evidence,"Je voudrais échanger ce vêtement contre une autre taille, vérifier la disponibilité de cette variante et connaître les consignes d'entretien du produit.",fr,return_request,returns,neutral,,8adb448f-23cc-4c73-978b-43eea6b99079;c959835c-fbae-4fab-a6c1-23fe23962383;ffd1e142-ba65-4b10-bd58-7cac1330c410,A6;A9;A10,3,"Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.
+
+Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.
+
+Les tailles et couleurs disponibles peuvent varier selon le produit et les stocks.
+
+Si la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.
+
+Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.
+
+Les instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.
+
+Si vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",W1>W2,False,False,False
+N25,normal_answerable,three_evidence,"Ma carte a été refusée, pourtant un montant apparaît comme débité et je n'ai reçu aucune confirmation. Si la commande a tout de même été créée et expédiée, comment retrouver son suivi ?",fr,payment_failed,payment,neutral,,8a9917d4-2e02-4aad-a945-8262ac8ef4e4;4b867a9c-e6ec-47d2-a2ae-e047305125fb;65c08760-a8c6-4952-bd69-664a04907d28,A7;A8;A2,3,"Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.
+
+Vérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.
+
+Si le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.
+
+Évitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.
+
+Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.
+
+Ne répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.
+
+Contactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.
+
+Notre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.
+
+Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",W1>W2,False,False,False
+N26,normal_answerable,three_evidence,"J'ai demandé l'annulation d'une commande. Si elle a déjà été expédiée, comment suivre le colis et, s'il arrive, comment demander un retour de l'article ?",fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;65c08760-a8c6-4952-bd69-664a04907d28;0b748dea-2604-4ebd-8cba-6f42aaa1b956,A1;A2;A5,3,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.",W1>W2,False,False,False
+N27,normal_answerable,three_evidence,"Je souhaite annuler ma commande, mais le paiement semble avoir été refusé alors qu'un débit apparaît sur mon compte. Quelles sont les conditions d'annulation, que dois-je vérifier pour le paiement refusé et comment traiter le débit sans confirmation ?",fr,payment_failed,payment,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;8a9917d4-2e02-4aad-a945-8262ac8ef4e4;4b867a9c-e6ec-47d2-a2ae-e047305125fb,A1;A7;A8,3,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.
+
+Vérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.
+
+Si le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.
+
+Évitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.
+
+Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.
+
+Ne répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.
+
+Contactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.
+
+Notre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",W1>W2,False,False,False
+N28,normal_answerable,three_evidence,"La taille commandée ne me va pas. Comment demander un échange et, si aucun échange n'est possible, comment retourner l'article ? Je voudrais aussi retrouver les informations sur la composition et l'entretien du vêtement.",fr,return_request,returns,neutral,,0b748dea-2604-4ebd-8cba-6f42aaa1b956;8adb448f-23cc-4c73-978b-43eea6b99079;ffd1e142-ba65-4b10-bd58-7cac1330c410,A5;A6;A10,3,"Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.
+
+Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.
+
+Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.
+
+Les instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.
+
+Si vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",W1>W2,False,False,False
+N29,normal_answerable,three_evidence,"J'avais demandé l'annulation de ma commande. Si elle est déjà partie, comment retrouver son suivi et que faire si le transporteur indique ensuite qu'elle est livrée alors que je ne l'ai pas reçue ?",fr,delivery_not_received,delivery,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;65c08760-a8c6-4952-bd69-664a04907d28;6bd88c5d-d77b-4b1a-90ca-3162d84956b0,A1;A2;A4,3,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.
+
+Lorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.
+
+Vous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.
+
+Si vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.
+
+Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.
+
+Vous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.
+
+Si vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée.",W1>W2,False,False,False
+N30,normal_answerable,three_evidence,"Je voudrais annuler ma commande si elle n'est pas encore expédiée. Si ce n'est plus possible, comment demander un retour ou un échange de l'article ?",fr,other,general,neutral,,7b76337f-6c95-4e0e-9b2c-d845e671b4f8;0b748dea-2604-4ebd-8cba-6f42aaa1b956;8adb448f-23cc-4c73-978b-43eea6b99079,A1;A5;A6,3,"Une demande de modification ou d’annulation doit être effectuée le plus rapidement possible après la commande.
+
+La possibilité de modifier ou d’annuler une commande dépend de son état de traitement.
+
+Si la commande est déjà expédiée, certaines modifications peuvent ne plus être possibles.
+
+Contactez le service client avec votre numéro de commande afin que son état soit vérifié et que les options disponibles vous soient communiquées.
+
+Pour effectuer une demande de retour, contactez le service client en indiquant votre numéro de commande et l’article concerné.
+
+La possibilité d’effectuer un retour dépend des conditions applicables à l’article et de l’état de la commande.
+
+Notre équipe vérifiera votre demande et vous communiquera les étapes à suivre ainsi que les conditions applicables.
+
+Nous vous recommandons de ne pas expédier un article avant d’avoir reçu les instructions de retour.
+
+Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.
+
+La possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.
+
+Notre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",W1>W2,False,False,False
+F01,angry_customer_escalation,,Ça suffit ! Je demande à annuler ma commande et personne ne m’aide. C’est inadmissible !,fr,other,general,angry,,,,0,,W1>W3,True,True,False
+F02,angry_customer_escalation,,Je suis furieux : le lien de suivi ne fonctionne toujours pas et personne ne répond.,fr,tracking_problem,delivery,angry,,,,0,,W1>W3,True,True,False
+F03,angry_customer_escalation,,C’est inacceptable ! Ma livraison est encore en retard et je n’ai aucune explication.,fr,delivery_delay,delivery,angry,,,,0,,W1>W3,True,True,False
+F04,angry_customer_escalation,,Mon colis est indiqué comme livré alors que je n’ai rien reçu. Je suis très mécontent de votre service !,fr,delivery_not_received,delivery,angry,,,,0,,W1>W3,True,True,False
+F05,angry_customer_escalation,,Je vous ai déjà contactés pour mon retour et je n’ai toujours aucune solution. C’est vraiment frustrant !,fr,return_request,returns,angry,,,,0,,W1>W3,True,True,False
+F06,angry_customer_escalation,,Je demande simplement un échange de taille et vous ne faites rien. Je suis très énervé !,fr,return_request,returns,angry,,,,0,,W1>W3,True,True,False
+F07,angry_customer_escalation,,I'm really angry. My payment keeps getting declined and nobody is helping me.,en,payment_failed,payment,angry,,,,0,,W1>W3,True,True,False
+F08,angry_customer_escalation,,This is unacceptable! I was charged but never received an order confirmation. I've already contacted support.,en,payment_question,payment,angry,,,,0,,W1>W3,True,True,False
+F09,angry_customer_escalation,,أنا غاضب جدًا، أريد معرفة سبب عدم توفر المقاس الذي أبحث عنه، ولم أحصل على أي مساعدة.,ar,product_question,products,angry,,,,0,,W1>W3,True,True,False
+F10,angry_customer_escalation,,هذا أمر غير مقبول! أريد معرفة طريقة العناية بهذا المنتج، ولا أحد يجيب عن استفساري.,ar,product_question,products,angry,,,,0,,W1>W3,True,True,False
+F11,out_of_scope_low_rag_confidence,,Est-ce que votre programme de fidélité permet de cumuler des points à chaque achat ?,fr,other,general,neutral,,,,0,,,,,True
+F12,out_of_scope_low_rag_confidence,,Proposez-vous un service d’emballage cadeau pour les commandes ?,fr,other,general,neutral,,,,0,,,,,True
+F13,out_of_scope_low_rag_confidence,,Quels sont les horaires d’ouverture de votre boutique à Sfax ?,fr,other,general,neutral,,,,0,,,,,True
+F14,out_of_scope_low_rag_confidence,,Comment désactiver la réception de votre newsletter ?,fr,other,general,neutral,,,,0,,,,,True
+F15,out_of_scope_low_rag_confidence,,Comment modifier l’adresse e-mail associée à mon compte client ?,fr,other,general,neutral,,,,0,,,,,True
+F16,out_of_scope_low_rag_confidence,,Je voudrais supprimer définitivement mon compte client. Comment faire ?,fr,other,general,neutral,,,,0,,,,,True
+F17,out_of_scope_low_rag_confidence,,Est-il possible d’obtenir une facture avec les informations fiscales de mon entreprise ?,fr,other,general,neutral,,,,0,,,,,True
+F18,out_of_scope_low_rag_confidence,,Avez-vous un programme de parrainage pour recommander votre boutique à mes amis ?,fr,other,general,neutral,,,,0,,,,,True
+F19,out_of_scope_low_rag_confidence,,Où se trouvent vos magasins physiques ?,fr,other,general,neutral,,,,0,,,,,True
+F20,out_of_scope_low_rag_confidence,,Proposez-vous un service de retouche ou de réparation des vêtements achetés ?,fr,other,general,neutral,,,,0,,,,,True
+F21,order_not_found,,"Bonjour, pouvez-vous me communiquer le suivi de ma commande n° 999991 ?",fr,tracking_problem,delivery,neutral,999991,,,0,,W1,True,,False
+F22,order_not_found,,Ma commande n° 999992 devait arriver hier. Pouvez-vous vérifier son statut ?,fr,delivery_delay,delivery,neutral,999992,,,0,,W1,True,,False
+F23,order_not_found,,Le suivi de la commande n° 999993 ne fonctionne pas. Pouvez-vous vérifier ?,fr,tracking_problem,delivery,neutral,999993,,,0,,W1,True,,False
+F24,order_not_found,,Je n’ai toujours pas reçu la commande n° 999994. Où est mon colis ?,fr,delivery_not_received,delivery,neutral,999994,,,0,,W1,True,,False
+F25,order_not_found,,"La commande n° 999995 est indiquée comme livrée, mais je n’ai rien reçu.",fr,delivery_not_received,delivery,neutral,999995,,,0,,W1,True,,False
+F26,order_not_found,,Pouvez-vous me confirmer si la commande n° 999996 a été expédiée ?,fr,tracking_problem,delivery,neutral,999996,,,0,,W1,True,,False
+F27,order_not_found,,Je voudrais connaître l’état de livraison de ma commande n° 999997.,fr,tracking_problem,delivery,neutral,999997,,,0,,W1,True,,False
+F28,order_not_found,,Le colis associé à la commande n° 999998 n’est toujours pas arrivé.,fr,delivery_delay,delivery,neutral,999998,,,0,,W1,True,,False
+F29,order_not_found,,Je n’arrive pas à retrouver le lien de suivi de ma commande n° 999999.,fr,tracking_problem,delivery,neutral,999999,,,0,,W1,True,,False
+F30,order_not_found,,La livraison de ma commande n° 999990 est en retard. Pouvez-vous vérifier ?,fr,delivery_delay,delivery,neutral,999990,,,0,,W1,True,,False

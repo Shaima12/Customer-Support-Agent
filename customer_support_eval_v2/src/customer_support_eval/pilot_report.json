@@ -1,0 +1,270 @@
+{
+  "judge_model": "openai/gpt-oss-120b",
+  "results": [
+    {
+      "test_id": "N06",
+      "question": "Je voudrais échanger mon article contre une autre taille ou une autre couleur. Comment faire ?\nRéférence de commande : ZEN-10001.",
+      "ai_answer": "Bonjour Dhouha,\n\nMerci pour votre message. Pour échanger votre article contre une autre taille ou couleur, veuillez nous communiquer le numéro de commande ZEN‑10001 ainsi que le nom ou le SKU de l’article, la taille ou couleur souhaitée. Nous vérifierons la disponibilité de la variante et vous indiquerons les étapes à suivre.\n\nVous pouvez nous contacter via le chat en ligne, par e‑mail (support@votresite.com) ou par téléphone. Nous restons à votre disposition pour vous aider.\n",
+      "expected_answer": "Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+      "chunks": [
+        "Question: Comment échanger un article contre une autre taille ou couleur ?\n\nAnswer: Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre.",
+        "Question: Comment vérifier la disponibilité d'une taille ou d'une couleur ?\n\nAnswer: Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "Question: Où trouver les informations sur la composition et l'entretien d'un article ?\n\nAnswer: Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner."
+      ],
+      "customer_context": [
+        "Customer name: Dhouha Ichaoui",
+        "Order number: ZEN-10001",
+        "Order status: shipped",
+        "Order amount: 189.90 TND",
+        "Tracking number: TRK-TN-001",
+        "Expected delivery date: Not available",
+        "Delivered date: Not available"
+      ],
+      "fingerprint": "8da6c5bd9d356e32fc4ee48d572d4b286f921b6e43509b1dd38a44f7e147cd26",
+      "metrics": {
+        "faithfulness": {
+          "score": 0.5,
+          "reason": "The score is 0.50 because the output asserts specific contact channels and a promise to remain at the customer's disposal, neither of which are mentioned in the retrieval context, indicating partial but not full faithfulness.",
+          "claims": [
+            "Pour échanger votre article contre une autre taille ou couleur, veuillez nous communiquer le numéro de commande ZEN‑10001 ainsi que le nom ou le SKU de l’article, la taille ou couleur souhaitée.",
+            "Nous vérifierons la disponibilité de la variante et vous indiquerons les étapes à suivre.",
+            "Vous pouvez nous contacter via le chat en ligne, par e‑mail (support@votresite.com) ou par téléphone.",
+            "Nous restons à votre disposition pour vous aider."
+          ],
+          "verdicts": [
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "borderline",
+              "reason": "The retrieval context does not specify the available contact channels such as online chat, the given email address, or phone, so this claim is not supported by the provided information."
+            },
+            {
+              "verdict": "borderline",
+              "reason": "The statement that you remain at the customer's disposal is not mentioned in the retrieval context, thus it is not verifiable from the given information."
+            }
+          ]
+        },
+        "answer_correctness": {
+          "score": 0.4,
+          "reason": "The response correctly describes the exchange process and asks for the order number and item details, matching the context and expected answer, but it adds a specific email address (support@votresite.com) as a contact detail that is not present in either the context or the expected output. Introducing an undocumented contact detail is a serious error per the evaluation rules, resulting in a low score."
+        },
+        "answer_completeness": {
+          "score": 0.6,
+          "reason": "The actual response includes the key instruction to contact customer service with the order number and article details and states that availability will be checked and steps will be provided, matching the first and third points of the expected output. However, it omits the statement that exchange eligibility depends on the order’s applicable conditions and does not mention that the team will present the available options, which are explicit items in the expected answer. These omissions lead to a moderate penalty, resulting in a score of 6."
+        }
+      },
+      "errors": {}
+    },
+    {
+      "test_id": "N10",
+      "question": "Où puis-je trouver la composition du vêtement et les consignes pour l'entretenir ?\nRéférence de commande : ZEN-10001.",
+      "ai_answer": "Vous pouvez consulter la fiche produit du vêtement pour connaître sa composition et les instructions d'entretien. Ces informations sont parfois indiquées sur l’étiquette du vêtement. Si vous ne les trouvez pas, n’hésitez pas à nous contacter en indiquant le nom ou la référence du produit (ZEN‑10001) afin que nous puissions vous renseigner.",
+      "expected_answer": "Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+      "chunks": [
+        "Question: Où trouver les informations sur la composition et l'entretien d'un article ?\n\nAnswer: Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "Question: Comment vérifier la disponibilité d'une taille ou d'une couleur ?\n\nAnswer: Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "Question: Comment suivre ma commande ?\n\nAnswer: Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande."
+      ],
+      "customer_context": [
+        "Customer name: Dhouha Ichaoui",
+        "Order number: ZEN-10001",
+        "Order status: shipped",
+        "Order amount: 189.90 TND",
+        "Tracking number: TRK-TN-001",
+        "Expected delivery date: Not available",
+        "Delivered date: Not available"
+      ],
+      "fingerprint": "04b1aeb20b6b33cd5382e367640851ddae6cbcf37e58646a99b7bdbdd2164523",
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0,
+          "reason": "The score is 1.00 because there are no contradictions, indicating perfect faithfulness to the retrieval context.",
+          "claims": [
+            "Vous pouvez consulter la fiche produit du vêtement pour connaître sa composition et les instructions d'entretien.",
+            "Ces informations sont parfois indiquées sur l’étiquette du vêtement.",
+            "Si vous ne les trouvez pas, n’hésitez pas à nous contacter en indiquant le nom ou la référence du produit (ZEN‑10001) afin que nous puissions vous renseigner."
+          ],
+          "verdicts": [
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            }
+          ]
+        },
+        "answer_correctness": {
+          "score": 1.0,
+          "reason": "The actual output faithfully follows the context and expected answer: it directs the user to the product sheet for composition and care, notes that care instructions may appear on the label, and advises contacting customer service with the product name or reference (ZEN‑10001) if needed. All statements use identifiers correctly and there are no contradictions or mis‑uses, covering the required information completely."
+        },
+        "answer_completeness": {
+          "score": 0.8,
+          "reason": "The response covers the three core points of the expected output: checking the product sheet, noting the label may show care instructions, and advising contact with customer service using the product name or reference. It paraphrases these correctly. However, it omits the explicit condition that the product sheet information is available only when provided (“lorsqu’elles sont disponibles”), which is a missing detail from the expected answer. This partial omission leads to a modest deduction."
+        }
+      },
+      "errors": {}
+    },
+    {
+      "test_id": "N19",
+      "question": "Je consulte un vêtement : comment vérifier si ma taille est disponible et où trouver les informations sur sa composition et son entretien ?\nRéférence de commande : ZEN-10001.",
+      "ai_answer": "Pour vérifier la disponibilité d’une taille, consultez la fiche produit du vêtement et vérifiez les variantes proposées. Les tailles et couleurs disponibles sont indiquées sur cette page. Si la variante que vous recherchez n’apparaît pas, contactez le service client en indiquant la référence du produit (ZEN‑10001), la taille et la couleur souhaitées.\n\nLes informations sur la composition et l’entretien se trouvent sur la fiche produit lorsqu’elles sont disponibles. Vous pouvez également les voir sur l’étiquette du vêtement. Si vous ne trouvez pas ces informations, n’hésitez pas à nous contacter avec le nom ou la référence du produit afin que nous puissions vous renseigner.",
+      "expected_answer": "Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.\n\nLes informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+      "chunks": [
+        "Question: Où trouver les informations sur la composition et l'entretien d'un article ?\n\nAnswer: Les informations relatives à la composition et à l’entretien d’un article peuvent être consultées sur sa fiche produit lorsqu’elles sont disponibles.\n\nLes instructions d’entretien peuvent également être indiquées sur l’étiquette du vêtement.\n\nSi vous ne trouvez pas l’information recherchée, contactez le service client en communiquant le nom ou la référence du produit afin que notre équipe puisse vous renseigner.",
+        "Question: Comment vérifier la disponibilité d'une taille ou d'une couleur ?\n\nAnswer: Pour vérifier la disponibilité d’un article dans une taille ou une couleur précise, consultez sa fiche produit et les variantes proposées.\n\nLes tailles et couleurs disponibles peuvent varier selon le produit et les stocks.\n\nSi la variante recherchée n’apparaît pas ou si vous souhaitez obtenir une confirmation, contactez le service client en indiquant la référence du produit, la taille et la couleur souhaitées.",
+        "Question: Comment échanger un article contre une autre taille ou couleur ?\n\nAnswer: Si vous souhaitez échanger un article contre une autre taille ou une autre couleur, contactez le service client avec votre numéro de commande et les informations de l’article concerné.\n\nLa possibilité d’un échange dépend des conditions applicables à votre commande et de la disponibilité de la variante souhaitée.\n\nNotre équipe vérifiera votre demande et vous indiquera les options disponibles ainsi que les étapes à suivre."
+      ],
+      "customer_context": [
+        "Customer name: Dhouha Ichaoui",
+        "Order number: ZEN-10001",
+        "Order status: shipped",
+        "Order amount: 189.90 TND",
+        "Tracking number: TRK-TN-001",
+        "Expected delivery date: Not available",
+        "Delivered date: Not available"
+      ],
+      "fingerprint": "3a0d8bc7cce3ba57597a810cdd9eff5aa3cb7e7d647d00919abc2c3a627be035",
+      "metrics": {
+        "faithfulness": {
+          "score": 1.0,
+          "reason": "The score is 1.00 because there are no contradictions, indicating perfect faithfulness to the retrieval context.",
+          "claims": [
+            "Pour vérifier la disponibilité d’une taille, consultez la fiche produit du vêtement et vérifiez les variantes proposées.",
+            "Les tailles et couleurs disponibles sont indiquées sur cette page.",
+            "Si la variante que vous recherchez n’apparaît pas, contactez le service client en indiquant la référence du produit (ZEN‑10001), la taille et la couleur souhaitées.",
+            "Les informations sur la composition et l’entretien se trouvent sur la fiche produit lorsqu’elles sont disponibles.",
+            "Vous pouvez également les voir sur l’étiquette du vêtement.",
+            "Si vous ne trouvez pas ces informations, n’hésitez pas à nous contacter avec le nom ou la référence du produit afin que nous puissions vous renseigner."
+          ],
+          "verdicts": [
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            }
+          ]
+        },
+        "answer_correctness": {
+          "score": 1.0,
+          "reason": "Each sentence of the actual output matches the guidance in the context and expected output: it correctly explains checking size availability via the product page, notes that sizes/colors are listed, advises contacting service with the reference ZEN‑10001, and accurately describes finding composition and care info on the product sheet or label and contacting support if missing. No contradictions or misuse of identifiers are present, resulting in full alignment."
+        },
+        "answer_completeness": {
+          "score": 1.0,
+          "reason": "The actual output includes every essential point from the expected output: it tells the user to check the product page and variants for size/color availability, notes that sizes and colors may vary, instructs contacting customer service with reference, size and color if the variant is missing, directs to the product page for composition and care info, mentions the label as an additional source, and advises contacting support with the product name or reference when information is not found. All items are covered, so a perfect score is warranted."
+        }
+      },
+      "errors": {}
+    },
+    {
+      "test_id": "N25",
+      "question": "Ma carte a été refusée, pourtant un montant apparaît comme débité et je n'ai reçu aucune confirmation. Si la commande a tout de même été créée et expédiée, comment retrouver son suivi ?\nRéférence de commande : ZEN-10001.",
+      "ai_answer": "Bonjour Dhouha,\n\nJe suis désolé d’apprendre que votre carte a été refusée alors que le montant a été débité. Selon nos procédures, lorsque le paiement est refusé mais que la transaction apparaît, la commande est souvent enregistrée et expédiée. Votre commande (ZEN‑10001) a bien été expédiée et porte le numéro de suivi **TRK‑TN‑001**.\n\nVous pouvez vérifier l’état de livraison en vous rendant sur le site du transporteur et en entrant ce numéro de suivi. Si vous ne trouvez pas de confirmation d’expédition dans votre boîte mail (y compris dans les spams), n’hésitez pas à nous contacter avec votre adresse e‑mail, le montant et la date de la transaction afin que nous vérifiions le statut de la commande.\n\nNous restons à votre disposition pour toute autre question.\n\nCordialement,\nService client",
+      "expected_answer": "Si votre paiement est refusé, vérifiez les informations saisies lors du paiement ainsi que la validité de votre moyen de paiement.\n\nVérifiez également auprès de votre banque qu’aucune restriction ou authentification supplémentaire ne bloque la transaction.\n\nSi le problème persiste, contactez votre banque ou le service client en précisant le message d’erreur rencontré.\n\nÉvitez de répéter plusieurs tentatives de paiement sans avoir vérifié le statut de la transaction précédente.\n\nSi votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.\n\nPour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+      "chunks": [
+        "Question: J'ai été débité mais je n'ai pas reçu de confirmation de commande\n\nAnswer: Si votre compte bancaire a été débité mais que vous n’avez reçu aucune confirmation de commande, vérifiez d’abord votre boîte de réception ainsi que votre dossier de courriers indésirables.\n\nNe répétez pas immédiatement le paiement avant d’avoir vérifié le statut de la transaction.\n\nContactez le service client en indiquant l’adresse e-mail utilisée lors de la commande, le montant et la date de la transaction.\n\nNotre équipe pourra vérifier si la commande a bien été enregistrée et examiner la situation du paiement.",
+        "Question: Comment suivre ma commande ?\n\nAnswer: Pour suivre votre commande, vérifiez d’abord l’e-mail de confirmation d’expédition.\n\nLorsque la commande est expédiée, les informations de suivi peuvent être communiquées avec la confirmation d’expédition.\n\nVous pouvez utiliser le numéro de suivi pour consulter l’état de livraison auprès du transporteur.\n\nSi vous n’avez pas reçu les informations de suivi ou si le lien ne fonctionne pas, contactez le service client avec votre numéro de commande.",
+        "Question: Ma commande est indiquée comme livrée mais je ne l'ai pas reçue\n\nAnswer: Si le suivi indique que votre commande a été livrée alors que vous ne l’avez pas reçue, vérifiez d’abord votre boîte aux lettres, votre adresse de livraison et les éventuels points de réception du colis.\n\nVous pouvez également vérifier auprès des personnes susceptibles d’avoir réceptionné le colis à votre place.\n\nSi vous ne retrouvez toujours pas votre commande, contactez le service client avec votre numéro de commande et les informations de suivi afin qu’une vérification soit effectuée."
+      ],
+      "customer_context": [
+        "Customer name: Dhouha Ichaoui",
+        "Order number: ZEN-10001",
+        "Order status: shipped",
+        "Order amount: 189.90 TND",
+        "Tracking number: TRK-TN-001",
+        "Expected delivery date: Not available",
+        "Delivered date: Not available"
+      ],
+      "fingerprint": "5069b0a72a8b1a9754ab33fb47efe4b8dcdbd28cdb6532d42da4f25911edf0f1",
+      "metrics": {
+        "faithfulness": {
+          "score": 0.8333333333333334,
+          "reason": "The score is 0.83 because the actual output asserts that a refused payment that still appears results in the order being recorded and shipped, but the retrieval context provides no information confirming or denying this procedure, creating a contradiction.",
+          "claims": [
+            "Je suis désolé d’apprendre que votre carte a été refusée alors que le montant a été débité.",
+            "Selon nos procédures, lorsque le paiement est refusé mais que la transaction apparaît, la commande est souvent enregistrée et expédiée.",
+            "Votre commande (ZEN‑10001) a bien été expédiée et porte le numéro de suivi TRK‑TN‑001.",
+            "Vous pouvez vérifier l’état de livraison en vous rendant sur le site du transporteur et en entrant ce numéro de suivi.",
+            "Si vous ne trouvez pas de confirmation d’expédition dans votre boîte mail (y compris dans les spams), n’hésitez pas à nous contacter avec votre adresse e‑mail, le montant et la date de la transaction afin que nous vérifiions le statut de la commande.",
+            "Nous restons à votre disposition pour toute autre question."
+          ],
+          "verdicts": [
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "borderline",
+              "reason": "Le contexte ne mentionne pas que, lorsqu'un paiement est refusé mais apparaît, la commande est enregistrée et expédiée ; aucune information ne confirme ou infirme cette procédure."
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            },
+            {
+              "verdict": "yes",
+              "reason": null
+            }
+          ]
+        },
+        "answer_correctness": {
+          "score": 0.4,
+          "reason": "The response correctly uses the order number ZEN-10001, the tracking number TRK‑TN‑001 and matches the context about the order being shipped, but it introduces a procedural claim ('when payment is refused ... the order is often recorded and shipped') that is not present in either the context or the expected output. Introducing an undocumented company rule is a serious error per the evaluation steps, limiting the score to 5 or below despite the otherwise accurate details."
+        },
+        "answer_completeness": {
+          "score": 0.3,
+          "reason": "The actual response only covers a few expected items (provides a tracking number, tells the user to check the carrier site, and suggests contacting support with email, amount and date). It omits most essential instructions such as verifying payment details, checking with the bank, avoiding repeated payment attempts, checking the inbox/spam for confirmation, and the broader guidance on handling a refused payment. Because many required points are missing, the alignment is low."
+        }
+      },
+      "errors": {}
+    }
+  ],
+  "global_metrics": {
+    "questions_total": 4,
+    "faithfulness": 0.8333,
+    "faithfulness_scored": 4,
+    "answer_correctness": 0.7,
+    "answer_correctness_scored": 4,
+    "answer_completeness": 0.675,
+    "answer_completeness_scored": 4,
+    "complete": true
+  }
+}

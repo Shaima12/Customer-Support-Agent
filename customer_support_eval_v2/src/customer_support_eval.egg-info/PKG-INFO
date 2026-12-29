@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: customer-support-eval
+Version: 2.1.0
+Summary: Isolated evaluation harness for an n8n/Supabase customer-support RAG application
+Requires-Python: >=3.11
+Requires-Dist: httpx<1,>=0.27
+Requires-Dist: deepeval
+Requires-Dist: groq
+Provides-Extra: dev
+Requires-Dist: pytest<10,>=8; extra == "dev"
+Requires-Dist: python-dotenv<2,>=1; extra == "dev"
+Provides-Extra: observability
+Requires-Dist: langfuse<6,>=5; extra == "observability"
